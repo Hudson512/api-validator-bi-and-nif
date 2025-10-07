@@ -49,18 +49,37 @@ Sistema profissional de validação de documentos angolanos (NIF e BI) via site 
 - **Node.js** 14.0 ou superior
 - **npm** ou **yarn**
 
-### Instalação
+### Instalação Automática (Recomendado)
 
+**Windows:**
 ```bash
 # Clonar o repositório
 git clone <url-do-repositorio>
 cd validador-sepe-api
 
-# Instalar dependências
+# Executar setup automático
+setup.bat
+```
+
+**Linux/macOS:**
+```bash
+# Clonar o repositório
+git clone <url-do-repositorio>
+cd validador-sepe-api
+
+# Dar permissão e executar setup
+chmod +x setup.sh
+./setup.sh
+```
+
+### Instalação Manual
+
+```bash
+# Instalar dependências (automaticamente instala Playwright)
 npm install
 
-# Instalar navegadores do Playwright
-npx playwright install
+# OU usar o comando de setup alternativo
+npm run setup
 ```
 
 ### Execução

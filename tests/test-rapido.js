@@ -19,7 +19,7 @@ async function testarAPI() {
         // 2. Testar validação NIF
         console.log('\n2️⃣ Testando validação NIF...');
         const nifResult = await api.post('/api/validar/nif', {
-            nif: '5410003608',
+            nif: '5001221345',
             options: { headless: true, timeout: 30000 }
         });
         
@@ -31,7 +31,7 @@ async function testarAPI() {
         // 3. Testar validação BI
         console.log('\n3️⃣ Testando validação BI...');
         const biResult = await api.post('/api/validar/bi', {
-            bi: '009161289LA044',
+            bi: '005861404BA043',
             options: { headless: true, timeout: 30000 }
         });
         

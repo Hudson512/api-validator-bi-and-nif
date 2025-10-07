@@ -7,15 +7,14 @@
 const app = require('./src/app');
 
 const PORT = process.env.PORT || 3000;
-const HOST = process.env.HOST || 'localhost';
 
 // Inicializar servidor
-const server = app.listen(PORT, HOST, () => {
+const server = app.listen(PORT,() => {
     console.log('\n🚀 API de Validação SEPE iniciada!');
     console.log('==================================================');
-    console.log(`🌐 Servidor rodando em: http://${HOST}:${PORT}`);
-    console.log(`📚 Documentação: http://${HOST}:${PORT}/`);
-    console.log(`📊 Status: http://${HOST}:${PORT}/api/status`);
+    console.log(`🌐 Servidor rodando em: http://localhost:${PORT}`);
+    console.log(`📚 Documentação: http://localhost:${PORT}/`);
+    console.log(`📊 Status: http://localhost:${PORT}/api/status`);
     console.log('==================================================');
     console.log('📋 Endpoints disponíveis:');
     console.log('  POST /api/validar/nif - Validar NIF');

@@ -18,8 +18,8 @@ class ValidadorBase {
      */
     async inicializar(options = {}) {
         const {
-            headless = false,
-            slowMo = 1000,
+            headless = true,
+            slowMo = 0,
             timeout = this.defaultTimeout
         } = options;
 
